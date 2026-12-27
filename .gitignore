@@ -1,0 +1,12 @@
+# segredos
+.env
+.env.*
+!.env.example
+
+# .NET
+bin/
+obj/
+
+# Node / Next
+node_modules/
+.next/
